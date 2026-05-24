@@ -24,6 +24,7 @@ Apple Siliconの最大の特徴は、**CPUとGPUがメモリを共有する「�
 | **RTX 3090/4090 (24GB)** | 7B-30BモデルのLoRA学習 | **ローカル学習の黄金スペック** |
 | **A100/H100 (Cloud)** | 大規模モデルのFull Fine-tuning | 圧倒的な計算速度 |
 
+
 *   **主要フレームワーク:** `Unsloth`, `Axolotl`, `PyTorch (CUDA)`
 
 ## ☁️ Option 3: Cloud GPU
