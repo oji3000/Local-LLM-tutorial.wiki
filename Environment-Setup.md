@@ -17,6 +17,7 @@ Apple Siliconの最大の特徴は、**CPUとGPUがメモリを共有する「�
 ## 🎮 Option 2: NVIDIA GPU (Linux / Windows WSL2)
 業界標準の環境です。CUDAによる最適化が進んでおり、学習速度は圧倒的です。
 
+
 | スペック | 向いている作業 | メリット |
 | :--- | :--- | :--- Man |
 | **RTX 3060/4060 (12GB)** | 7BモデルのQLoRA学習 | 安価に開始可能 |
